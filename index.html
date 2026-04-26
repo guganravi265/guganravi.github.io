@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gugan Ravi — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============= HEADER ============= -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <span class="header-logo">Gugan <span>Ravi</span></span>
+        <nav>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark theme">
+            <span class="toggle-icon sun">☀</span>
+            <span class="toggle-icon moon">☽</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============= HERO ============= -->
+  <div class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-eyebrow">Senior Software Engineer · Bangalore</p>
+          <h1 class="hero-name">Gugan<br><em>Ravi</em></h1>
+          <p class="hero-summary">
+            I build things that matter — scalable APIs, data-driven interfaces,
+            and distributed systems that survive the real world. Five years turning
+            ambiguous problems into elegant, working software.
+          </p>
+          <div class="hero-contacts">
+            <a href="mailto:gugan@example.com" class="contact-pill"><span class="icon">✉</span> gugan@example.com</a>
+            <a href="+91 95002 31364" class="contact-pill"><span class="icon">☏</span> +91 95002 31364</a>
+            <a href="https://github.com" class="contact-pill" target="_blank"><span class="icon">⌥</span> github/guganravi</a>
+            <a href="https://linkedin.com" class="contact-pill" target="_blank"><span class="icon">in</span> linkedin/guganravi</a>
+          </div>
+        </div>
+        <!-- <div class="hero-avatar" aria-hidden="true">GR</div> -->
+        <img class="hero-avatar" src="gugan.png" alt="Gugan Ravi" />
+      </div>
+    </section>
+
+    <!-- ============= MAIN RESUME LAYOUT ============= -->
+    <div class="resume-layout">
+
+      <!-- ====== SIDEBAR ====== -->
+      <aside class="sidebar">
+
+        <div class="sidebar-section reveal">
+          <p class="sidebar-label">Languages</p>
+          <div class="skill-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">Go</span>
+            <span class="tag">Rust</span>
+            <span class="tag">SQL</span>
+            <span class="tag">GraphQL</span>
+          </div>
+        </div>
+
+        <div class="sidebar-section reveal">
+          <p class="sidebar-label">Frameworks</p>
+          <div class="skill-tags">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">gRPC</span>
+          </div>
+        </div>
+
+        <div class="sidebar-section reveal">
+          <p class="sidebar-label">Proficiency</p>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>System Design</span><span>95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Backend / APIs</span><span>92%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>Frontend</span><span>80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>DevOps / Infra</span><span>75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span>ML / Data</span><span>65%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+          </div>
+        </div>
+
+        <div class="sidebar-section reveal" id="education">
+          <p class="sidebar-label">Education</p>
+          <div class="edu-item">
+            <p class="edu-degree">B.Sc. Computer Science</p>
+            <p class="edu-school">Amrita University</p>
+            <p class="edu-year">2018 – 2022</p>
+          </div>
+        </div>
+
+        <div class="sidebar-section reveal">
+          <p class="sidebar-label">Tools</p>
+          <div class="skill-tags">
+            <span class="tag">AWS</span>
+            <span class="tag">GCP</span>
+            <span class="tag">Docker</span>
+            <span class="tag">K8s</span>
+            <span class="tag">Terraform</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Postgres</span>
+            <span class="tag">Figma</span>
+          </div>
+        </div>
+
+      </aside>
+
+      <!-- ====== MAIN CONTENT ====== -->
+      <main class="main-content">
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+          <div class="section-header">
+            <h2 class="section-title">Experience</h2>
+            <div class="section-line"></div>
+            <span class="section-count">04 roles</span>
+          </div>
+
+          <div class="timeline">
+
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="exp-header">
+                <h3 class="exp-role">Senior Software Engineer</h3>
+                <span class="exp-period">2026 — Present</span>
+              </div>
+              <p class="exp-company">Ericsson Pvt Ltd</p>
+              <p class="exp-desc">Technical lead for the core platform team. Own the architecture of a multi-tenant data processing pipeline serving 40M+ events per day.</p>
+              <ul class="exp-achievements">
+                <li>Reduced p99 API latency from 840ms to 95ms by redesigning the event ingestion pipeline with Kafka and async processing.</li>
+                <li>Led migration from monolith to a domain-oriented microservices architecture, cutting deploy cycle from 2 hours to 8 minutes.</li>
+                <li>Mentored 6 engineers; established internal RFC process adopted org-wide.</li>
+                <li>Shipped ML-powered anomaly detection feature used by 3,000+ enterprise customers.</li>
+              </ul>
+              <div class="exp-stack">
+                <span class="tag">Go</span><span class="tag">Kafka</span><span class="tag">K8s</span><span class="tag">Postgres</span><span class="tag">React</span>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="exp-header">
+                <h3 class="exp-role">Software Engineer</h3>
+                <span class="exp-period">2022 — 2025</span>
+              </div>
+              <p class="exp-company">Deloitte</p>
+              <p class="exp-desc">Full-stack ownership of trading analytics dashboard and real-time data feed infrastructure for institutional clients.</p>
+              <ul class="exp-achievements">
+                <li>Built a WebSocket-based real-time market data pipeline processing 500k+ ticks/sec with &lt;5ms fanout latency.</li>
+                <li>Designed GraphQL federation layer unifying five internal data services, reducing frontend data-fetching code by 60%.</li>
+                <li>Achieved SOC 2 Type II compliance by implementing row-level security and comprehensive audit logging.</li>
+              </ul>
+              <div class="exp-stack">
+                <span class="tag">TypeScript</span><span class="tag">GraphQL</span><span class="tag">Redis</span><span class="tag">Next.js</span>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="exp-header">
+                <h3 class="exp-role">Intern</h3>
+                <span class="exp-period">2021 — 2022</span>
+              </div>
+              <p class="exp-company">Google · Bangalore</p>
+              <p class="exp-desc">First engineering role post-graduation. Worked on customer-facing e-commerce APIs and internal tooling.</p>
+              <ul class="exp-achievements">
+                <li>Developed REST APIs for checkout and inventory management serving 2M monthly active users.</li>
+                <li>Improved test coverage from 32% to 84%, reducing production incidents by ~40%.</li>
+              </ul>
+              <div class="exp-stack">
+                <span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">React</span>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+          <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <div class="section-line"></div>
+            <span class="section-count">06 selected</span>
+          </div>
+
+          <div class="projects-grid">
+
+            <article class="project-card reveal">
+              <p class="project-type">Open Source</p>
+              <h3 class="project-name">Patchwork ORM</h3>
+              <p class="project-desc">A lightweight, zero-dependency TypeScript ORM for Postgres with compile-time query validation and type-safe joins.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">TypeScript</span><span class="tag">Postgres</span></div>
+                <div class="project-links">
+                  <a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a>
+                  <a href="#" class="icon-link" title="Live demo" aria-label="Live">↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-type">Side Project</p>
+              <h3 class="project-name">Logstream</h3>
+              <p class="project-desc">Self-hosted, real-time log aggregation dashboard. Ingests from syslog, CloudWatch, and custom sources with full-text search.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">Go</span><span class="tag">React</span><span class="tag">ClickHouse</span></div>
+                <div class="project-links"><a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a></div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-type">Hackathon · 1st Place</p>
+              <h3 class="project-name">Threadline</h3>
+              <p class="project-desc">AI-powered email thread summariser that clusters related emails and extracts action items using an LLM pipeline.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">Python</span><span class="tag">LangChain</span></div>
+                <div class="project-links">
+                  <a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a>
+                  <a href="#" class="icon-link" title="Demo" aria-label="Demo">↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-type">Open Source</p>
+              <h3 class="project-name">bench.sh</h3>
+              <p class="project-desc">One-shot Bash script for synthetic benchmarking of Linux servers — CPU, disk I/O, network, and memory in a single run.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">Bash</span><span class="tag">Linux</span></div>
+                <div class="project-links"><a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a></div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-type">Research</p>
+              <h3 class="project-name">CRDTs in Rust</h3>
+              <p class="project-desc">Exploration of conflict-free replicated data types (G-Counter, LWW-Register, OR-Set) for distributed collaboration apps.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">Rust</span><span class="tag">CRDT</span></div>
+                <div class="project-links"><a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a></div>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <p class="project-type">Side Project</p>
+              <h3 class="project-name">Cron Visualizer</h3>
+              <p class="project-desc">Interactive tool that parses cron expressions and renders an annotated timeline, next-run predictions, and a human-readable description.</p>
+              <div class="project-footer">
+                <div class="project-stack"><span class="tag">React</span><span class="tag">TypeScript</span></div>
+                <div class="project-links">
+                  <a href="#" class="icon-link" title="GitHub" aria-label="GitHub">⌥</a>
+                  <a href="#" class="icon-link" title="Live" aria-label="Live">↗</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ============= FOOTER ============= -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-sig">Always building.</span>
+        <span class="footer-meta">guagn@example.com · Updated Apr 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============= JAVASCRIPT ============= -->
+  <script>
+    /* ---------- Theme Toggle (with localStorage persistence) ---------- */
+    const html   = document.documentElement;
+    const toggle = document.getElementById('themeToggle');
+
+    const saved      = localStorage.getItem('resume-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initial    = saved || (prefersDark ? 'dark' : 'light');
+    html.setAttribute('data-theme', initial);
+
+    toggle.addEventListener('click', () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('resume-theme', next);
+    });
+
+    /* ---------- Skill Bar Animation ---------- */
+    const barFills = document.querySelectorAll('.skill-bar-fill');
+    const barObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.width = entry.target.dataset.width + '%';
+          barObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    barFills.forEach(bar => barObserver.observe(bar));
+
+    /* ---------- Reveal on Scroll ---------- */
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          entry.target.style.transitionDelay = `${i * 0.04}s`;
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
